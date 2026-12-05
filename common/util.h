@@ -57,4 +57,28 @@ static inline const char *pstr(const cJSON *m,const char *k){
   const cJSON *v=cJSON_GetObjectItemCaseSensitive(p,k);
   return cJSON_IsString(v) ? v->valuestring : NULL;
 }
+
+/* ===== Journal horodaté commun (É3) =====
+   Une ligne par étape :  ts_ns|noeud|ev_id|etape|details
+   Fichier : results/events.log, ou celui de la variable d'environnement AIRPORT_LOG.
+   open(O_APPEND) + un seul write() : plusieurs processus peuvent écrire en même
+   temps sans mélanger leurs lignes. */
+#include <stdarg.h>
+#include <fcntl.h>
+#include <unistd.h>
+
+static inline void log_event(const char *node,long ev_id,const char *stage,const char *fmt,...){
+  char det[256]="", line[512];
+  if(fmt){ va_list ap; va_start(ap,fmt); vsnprintf(det,sizeof det,fmt,ap); va_end(ap); }
+  int n=snprintf(line,sizeof line,"%lld|%s|%ld|%s|%s\n",
+                 (long long)now_ns(),node,ev_id,stage,det);
+  if(n<0) return;
+  if(n>=(int)sizeof line){ n=(int)sizeof line-1; line[n-1]='\n'; }
+  const char *path=getenv("AIRPORT_LOG"); if(!path) path="results/events.log";
+  int fd=open(path,O_WRONLY|O_CREAT|O_APPEND,0644);
+  if(fd<0) return;
+  ssize_t w=write(fd,line,(size_t)n); (void)w;
+  close(fd);
+}
+
 #endif

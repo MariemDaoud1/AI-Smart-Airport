@@ -1,0 +1,2 @@
+SANS synchronisation : 9997 double(s) allocation(s) sur 10000 essais
+AVEC synchronisation : 0 double(s) allocation(s) sur 10000 essais
