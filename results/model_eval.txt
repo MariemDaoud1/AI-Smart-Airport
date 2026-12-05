@@ -1,0 +1,14 @@
+42 jours (565401 paires) : 25 entraînement, 8 validation, 9 test
+méthode                 Brier   PR-AUC      ECE
+taux moyen             0.1809    0.237   0.0035
+règle déterministe     0.1479    0.599   0.1479
+modèle brut            0.0790    0.831   0.0077
+modèle calibré         0.0790    0.828   0.0073
+Validation Brier : le modèle calibré bat la règle déterministe.
+violations de monotonie : retard 0, durée de correspondance 0, seuil 0
+TU701 via G12 (620 m) -> risque 0.3019 (0.30)
+TU701 via G15 (760 m) -> risque 0.3405 (0.34)
+TU701 via G18 (480 m) -> risque 0.2648 (0.26)
+ordre des risques TU701 (attendu G18 < G12 < G15) : OK
+inférence (50 tirages de seuil) : moyenne 7.09 ms, p99 15.01 ms
+modèle sauvegardé dans py/model.joblib
