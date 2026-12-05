@@ -1,0 +1,6 @@
+Requête TU701 (G18, 480 m) :
+{"id":1,"type":"PREDICT_REQ","origin":"A","ts_ns":0,"payload":{"flight":"TU701","delay_min":22,"n_connecting":38,"time_left_min":55,"gate_distance_m":480,"security_wait_min":20}}
+Réponse Nœud B :
+{"id":1,"type":"RISK_RESULT","origin":"B","ts_ns":364433609000000,"payload":{"flight":"TU701","risk":0.229,"infer_ms":8.22}}
+Test robustesse (JSON invalide + GATE_DOWN ignorés) -> Requête TU701 (G15, 760 m) :
+{"id":3,"type":"RISK_RESULT","origin":"B","ts_ns":364433625000000,"payload":{"flight":"TU701","risk":0.294,"infer_ms":3.28}}
