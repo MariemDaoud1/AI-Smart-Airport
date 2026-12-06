@@ -1,0 +1,43 @@
+### ./bin/rt_tasks
+== démo rt_tasks : ordonnanceur normal, C x1, 3 s
+!!! ALERTE CRITIQUE (ev 10) : porte G12 en panne (simulée)
+
+tâche         type     P      C     D   jobs   rép.moy   rép.max dépas.
+T5_decision    per     50   20.0    50     60   20.09 ms   20.24 ms      0
+T1_vols        per    100   15.0   100     30   15.11 ms   15.25 ms      0
+T4_portes      spo    100   40.0   100      6   40.09 ms   40.13 ms      0
+T7_historique  ape      0    5.0     0    620    5.00 ms    5.45 ms      0
+U (C/P, hors apériodique) = 0.950
+alertes critiques : 1 (dépassées : 0)
+### taskset -c 0 ./bin/rt_tasks
+== démo rt_tasks : ordonnanceur normal, C x1, 3 s
+!!! ALERTE CRITIQUE (ev 10) : porte G12 en panne (simulée)
+
+tâche         type     P      C     D   jobs   rép.moy   rép.max dépas.
+T5_decision    per     50   20.0    50     59   21.61 ms   30.80 ms      0
+T1_vols        per    100   15.0   100     30   16.31 ms   18.81 ms      0
+T4_portes      spo    100   40.0   100      6   41.50 ms   44.02 ms      0
+T7_historique  ape      0    5.0     0    333    8.73 ms   74.98 ms      0
+U (C/P, hors apériodique) = 0.950
+alertes critiques : 1 (dépassées : 0)
+### taskset -c 0 ./bin/rt_tasks rt
+== démo rt_tasks : SCHED_FIFO, C x1, 3 s
+!!! ALERTE CRITIQUE (ev 10) : porte G12 en panne (simulée)
+
+tâche         type     P      C     D   jobs   rép.moy   rép.max dépas.
+T5_decision    per     50   20.0    50     61   20.02 ms   20.09 ms      0
+T1_vols        per    100   15.0   100     30   42.98 ms   75.36 ms      0
+T4_portes      spo    100   40.0   100      6   40.02 ms   40.06 ms      0
+T7_historique  ape      0    5.0     0    262   11.83 ms   80.48 ms      0
+U (C/P, hors apériodique) = 0.950
+alertes critiques : 1 (dépassées : 0)
+### taskset -c 0 ./bin/rt_tasks rt overload
+== démo rt_tasks : SCHED_FIFO, C x3, 3 s
+
+tâche         type     P      C     D   jobs   rép.moy   rép.max dépas.
+T5_decision    per     50   60.0    50     48  337.01 ms  648.51 ms     48
+T1_vols        per    100   45.0   100     15 2753.80 ms 2993.47 ms     15
+T4_portes      spo    100  120.0   100      3  120.02 ms  120.03 ms      3
+T7_historique  ape      0    5.0     0     50   81.70 ms  955.72 ms      0
+U (C/P, hors apériodique) = 2.850
+alertes critiques : 49 (dépassées : 0)

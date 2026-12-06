@@ -1,0 +1,2 @@
+SANS synchronisation : 12 bus utilisés en même temps au maximum (il en existe 5)
+AVEC synchronisation : 5 bus utilisés en même temps au maximum (il en existe 5)
