@@ -58,6 +58,8 @@ G12 est hors service, donc seules G15 et G18 sont candidates. Avec deux portes p
 ## 3. Architecture
 
 ```
+bin/inject (professeur) --DELAY_EVENT / GATE_EVENT / QUEUE_EVENT--> Nœud A (port 5001)
+
 Nœud A (Flight, C)  --PREDICT_REQ-->  Nœud B (IA, Python, port 5002)
       |                                        |
       |<-------------- RISK_RESULT ------------+
@@ -69,7 +71,7 @@ Nœud A (Flight, C)  --PREDICT_REQ-->  Nœud B (IA, Python, port 5002)
 
 | Nœud | Langage | Responsabilité |
 |---|---|---|
-| **A** (Flight) | C | Lance le scénario, interroge le modèle une fois par vol et par porte candidate, envoie les demandes de décision |
+| **A** (Flight) | C | Écoute les événements injectés en direct (port 5001), T1 surveille les vols, T2 la file de sécurité, T3 interroge le modèle une fois par vol et par porte candidate, puis envoie les demandes de décision |
 | **B** (IA) | Python | Charge le modèle une seule fois et répond aux demandes de prédiction |
 | **C** (Decision) | C | Ordonne les demandes (`fixed` ou `ai`), réserve les portes, affiche la décision et le temps de réponse |
 
@@ -222,35 +224,42 @@ Signification des champs de `PREDICT_REQ` : `delay_min` est le retard connu du v
 | Plateforme | Linux ou WSL2 |
 
 ```
-common/        util.h, cJSON.c, cJSON.h, PROTOCOL.md
-c/             race.c, periodic.c, node_a.c, node_c.c
-py/            fetch_real.py, build_pairs.py, world.py, train.py,
-               predictor_service.py, sched_sim.py
+common/        util.h (dont log_event), cJSON.c, cJSON.h, PROTOCOL.md
+c/             race.c, bus.c, periodic.c, rt_tasks.c, rt_tasks.h,
+               node_a.c, node_c.c, inject.c
+py/            fetch_real.py, build_pairs.py, data_checks.py, world.py,
+               train.py, predictor_service.py, eventlog.py, fake_node_a.py,
+               passenger_sim.py, sched_sim.py, timeline.py, bench_latency.py
 data/          real_flights.csv, pairs.csv (générés)
 sim/           diagrammes de Gantt (générés)
+rapport/       sections du rapport
 results/       logs et mesures des expériences
 bin/           exécutables (générés par make)
-Makefile
-run_demo.sh    lance les trois nœuds dans tmux
+makefile
+run_demo.sh    démonstration : tmux (live) ou auto (scénario rejoué, logs dans results/)
 ```
 
 ---
 
 ## 11. Installation
 
-Linux ou WSL2 (Ubuntu), avec `gcc`, `make` et Python 3.11.
+Linux ou WSL2 (Ubuntu), avec `gcc`, `make` et Python 3.11 ou 3.12.
 
 ```bash
-sudo apt install build-essential python3-pip python3-venv tmux
+sudo apt install git build-essential python3-pip python3-venv tmux
+git clone https://github.com/MariemDaoud1/AI-Smart-Airport.git && cd AI-Smart-Airport
 python3 -m venv .venv && source .venv/bin/activate
-pip install scikit-learn pandas numpy joblib matplotlib datasets
+pip install -r requirements.txt
+make
 
 # bibliothèque JSON en C, copiée dans le dépôt
 curl -L -o common/cJSON.c https://raw.githubusercontent.com/DaveGamble/cJSON/v1.7.18/cJSON.c
 curl -L -o common/cJSON.h https://raw.githubusercontent.com/DaveGamble/cJSON/v1.7.18/cJSON.h
 ```
 
-Toutes les commandes se lancent depuis la racine du dépôt.
+**Important :** `py/model.joblib` a été enregistré avec scikit-learn **1.8.0** (version fixée dans `requirements.txt`). Avec une autre version, le nœud B ne charge pas le modèle et le nœud A utilise un risque fixe de 0,5 pour tous les vols.
+
+Toutes les commandes se lancent depuis la racine du dépôt, avec le venv activé (`source .venv/bin/activate`).
 
 ---
 
@@ -282,39 +291,74 @@ taskset -c 0 ./bin/periodic            # un seul cœur : contention
 sudo taskset -c 0 ./bin/periodic rt    # un seul cœur + SCHED_FIFO
 ```
 
-**4. Démonstration bout en bout** (démarrer B et C avant A)
+**4. Démonstration bout en bout en direct** (tmux, 4 panneaux : B, C, A et un terminal pour injecter)
 
 ```bash
-./run_demo.sh fixed        # ou ai : lance B, C et A dans tmux
+chmod +x run_demo.sh
+./run_demo.sh ai           # ou fixed
 ```
 
-Ou à la main, dans trois terminaux :
+Dans le panneau `inject>`, le professeur déclenche les événements :
 
 ```bash
-python py/predictor_service.py     # nœud B
-./bin/node_c fixed                 # nœud C
-./bin/node_a                       # scénario
+./bin/inject gate G12 down      # porte G12 hors service
+./bin/inject delay TU701 25     # nouveau retard total de TU701
+./bin/inject queue 150          # file de sécurité de 150 personnes
+python3 py/timeline.py          # chronologie de l'événement à la décision
 ```
 
-Arrêter le nœud C (Ctrl-C), puis comparer : `./bin/node_c ai`, et `./bin/node_c ai first` pour isoler l'apport du choix de porte. En cas d'`Address already in use`, un ancien processus tient le port (`pkill node_c`).
+Quitter : `Ctrl-b` puis `d`, puis `tmux kill-session -t airport`.
+
+Ou à la main, dans quatre terminaux (démarrer B et C avant A) :
+
+```bash
+python3 py/predictor_service.py    # nœud B
+./bin/node_c ai                    # nœud C (fixed, ai ou ai first)
+./bin/node_a                       # nœud A (option 6vols : surcharge)
+./bin/inject gate G12 down         # événements
+```
+
+**5. Expériences rejouées automatiquement** (sans tmux, logs dans `results/`)
+
+```bash
+./run_demo.sh auto fixed           # scénario : gate G12 down, delay TU701 25, queue 150
+./run_demo.sh auto ai
+./run_demo.sh auto "ai first"      # isole l'apport du choix de porte
+./run_demo.sh auto ai 6vols        # surcharge : événements doublés
+python3 py/timeline.py results/events_ai.log
+```
+
+**6. Latence A → B sous charge** (nœud B lancé dans un autre terminal)
+
+```bash
+python3 py/bench_latency.py 1 10 50 | tee results/latency.txt
+```
+
+En cas d'`Address already in use`, un ancien processus tient le port : `pkill node_a; pkill node_c; pkill -f predictor_service`.
 
 ---
 
 ## 13. Expériences à rapporter
 
-À compléter avec des valeurs mesurées (rediriger les sorties vers `results/`).
+Valeurs mesurées (WSL2 Ubuntu). Les sorties brutes sont dans `results/`.
 
 | # | Expérience | Commande | Résultat mesuré |
 |---|---|---|---|
-| 1 | Course critique sur les portes | `./bin/race nosync` / `sync` | À compléter |
-| 2 | Taux par durée prévue vs Gate03 | `python py/build_pairs.py` | À compléter |
-| 3 | Modèle contre règle déterministe | `python py/train.py` | Brier, PR-AUC, calibration : à compléter |
-| 4 | Temps d'inférence (moyenne, p99) | `python py/train.py` | À compléter |
-| 5 | Temps d'exécution et dépassements des threads | `./bin/periodic` (3 variantes) | À compléter |
-| 6 | RM, DM, EDF et étude de charge | `python py/sched_sim.py` | À compléter |
-| 7 | Priorités fixes contre priorités IA | `node_c fixed` / `ai` | Temps de réponse de TU701 : à compléter |
-| 8 | Apport du choix de porte | `node_c ai` / `ai first` | À compléter |
-| 9 | Latence inter-nœuds sous charge | plusieurs instances de `node_a` | À compléter |
-| 10 | Surcharge : événements doublés | 6 vols dans `node_a` | À compléter |
+| 1 | Course critique sur les portes | `./bin/race nosync` / `sync` | Sans synchronisation : 9 997 doubles allocations sur 10 000 essais. Avec sémaphore + mutex : 0. Bus (`./bin/bus`) : 12 bus utilisés au maximum sans synchronisation pour 5 existants, 5 avec (`results/race.txt`, `results/bus.txt`) |
+| 2 | Taux par durée prévue vs Gate03 | `python py/build_pairs.py` | À compléter (É1) |
+| 3 | Modèle contre règle déterministe | `python py/train.py` | 42 jours, 565 401 paires. Brier : taux moyen 0,181, règle 0,148, modèle calibré **0,079**. PR-AUC 0,828, ECE 0,007. 0 violation de monotonie (`results/model_eval.txt`) |
+| 4 | Temps d'inférence (moyenne, p99) | `python py/train.py` | 7,1 ms en moyenne, p99 15,0 ms (50 tirages de seuil) |
+| 5 | Temps d'exécution et dépassements des threads | `./bin/periodic` (3 variantes) | Multi-cœur : T5 20,6 ms max. 1 cœur sans priorités : T5 jusqu'à 32,5 ms. 1 cœur SCHED_FIFO : T5 20,4 ms, T1 35,8 ms, T2 70,4 ms. 0 dépassement (`results/periodic.txt`, `rapport/E4_temps_reel.md`) |
+| 6 | RM, DM, EDF et étude de charge | `python py/sched_sim.py` | `base` : 0 dépassement pour les 3 politiques. `rm_vs_edf` : RM 1, EDF 0. `rm_vs_dm` : RM 1, DM 0. Charge x3 : RM 3, DM 3, EDF 6 (`results/sched_sim.txt`, `sim/`) |
+| 7 | Priorités fixes contre priorités IA | `./run_demo.sh auto fixed` / `ai` | Panne de G12, 3 répétitions. `fixed` : TU701 part en **bus**, 446,5 ms en moyenne. `ai` : TU701 obtient **G18**, 278,2 ms en moyenne (−38 %) (`results/comparaison.txt`) |
+| 8 | Apport du choix de porte | `./run_demo.sh auto ai` / `"ai first"` | `ai` : TU701 obtient G18, risque **0,229**. `ai first` : G15, risque **0,294** |
+| 9 | Latence inter-nœuds sous charge | `python3 py/bench_latency.py 1 10 50` | 1 client : 8,5 ms en moyenne, p99 20,4 ms. 10 clients : 486 / 574 ms. 50 clients : 2 359 / 3 217 ms. Réseau < 18 ms dans tous les cas : le goulot est l'inférence dans le nœud B (débit de 118 à 20 réponses/s) (`results/latency.txt`) |
+| 10 | Surcharge : événements doublés | `./run_demo.sh auto fixed 6vols` / `ai 6vols` | `fixed` : TU705 (35 %) et TU701 (23 %) partent en bus. `ai` : TU705 obtient G15 (268 ms) et TU701 G18 (366 ms). Dernière décision : 496 ms avec 3 vols, 767 ms avec 6 vols : le nœud C sature (`results/surcharge_6vols.txt`) |
+| 11 | Chronologie événement → décision | `python3 py/timeline.py` | Mode `ai`, 3 vols. Panne G12 : 296 à 496 ms. Retard TU701 : 229 ms. File 150 : 665 à 865 ms, dont environ 475 ms d'attente du réveil de T2 (période 500 ms) (`results/timeline_ai.txt`) |
+
+**Limites observées :**
+- l'événement « file de sécurité » dépasse le budget de 400 ms, car T2 ne lit la file que toutes les 500 ms ;
+- le nœud B ne tient plus la deadline de 200 ms à partir de 10 clients simultanés ;
+- le nœud C traite environ une décision toutes les 100 ms (inter-arrivée minimale de T4), donc le temps total croît avec le nombre de vols.
 
 ---

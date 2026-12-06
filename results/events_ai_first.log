@@ -1,0 +1,329 @@
+2336402095058|C|0|T5_decision|resp_ms=2.493;D_ms=50;respectee
+2336450783908|C|1|T5_decision|resp_ms=1.192;D_ms=50;respectee
+2336500524177|C|2|T5_decision|resp_ms=0.929;D_ms=50;respectee
+2336555773456|C|3|T5_decision|resp_ms=6.181;D_ms=50;respectee
+2336599849557|C|4|T5_decision|resp_ms=0.257;D_ms=50;respectee
+2336652116224|C|5|T5_decision|resp_ms=2.523;D_ms=50;respectee
+2336702084117|C|6|T5_decision|resp_ms=2.493;D_ms=50;respectee
+2336750228779|C|7|T5_decision|resp_ms=0.637;D_ms=50;respectee
+2336802067999|C|8|T5_decision|resp_ms=2.476;D_ms=50;respectee
+2336851993026|C|9|T5_decision|resp_ms=2.401;D_ms=50;respectee
+2336901918778|C|10|T5_decision|resp_ms=2.325;D_ms=50;respectee
+2336952167256|C|11|T5_decision|resp_ms=2.576;D_ms=50;respectee
+2336999888878|C|12|T5_decision|resp_ms=0.291;D_ms=50;respectee
+2337049794425|C|13|T5_decision|resp_ms=0.202;D_ms=50;respectee
+2337102091381|C|14|T5_decision|resp_ms=2.500;D_ms=50;respectee
+2337152001397|C|15|T5_decision|resp_ms=2.408;D_ms=50;respectee
+2337201859840|C|16|T5_decision|resp_ms=2.269;D_ms=50;respectee
+2337249997165|C|17|T5_decision|resp_ms=0.406;D_ms=50;respectee
+2337302041671|C|18|T5_decision|resp_ms=2.451;D_ms=50;respectee
+2337352035431|C|19|T5_decision|resp_ms=2.412;D_ms=50;respectee
+2337401898055|C|20|T5_decision|resp_ms=2.306;D_ms=50;respectee
+2337450973840|C|21|T5_decision|resp_ms=1.383;D_ms=50;respectee
+2337499956026|C|22|T5_decision|resp_ms=0.358;D_ms=50;respectee
+2337551964448|C|23|T5_decision|resp_ms=2.373;D_ms=50;respectee
+2337601831331|C|24|T5_decision|resp_ms=2.241;D_ms=50;respectee
+2337649820485|C|25|T5_decision|resp_ms=0.226;D_ms=50;respectee
+2337699934216|C|26|T5_decision|resp_ms=0.339;D_ms=50;respectee
+2337749827588|C|27|T5_decision|resp_ms=0.236;D_ms=50;respectee
+2337802086916|C|28|T5_decision|resp_ms=2.492;D_ms=50;respectee
+2337849774634|C|29|T5_decision|resp_ms=0.184;D_ms=50;respectee
+2337900102213|C|30|T5_decision|resp_ms=0.504;D_ms=50;respectee
+2337952205472|C|31|T5_decision|resp_ms=2.614;D_ms=50;respectee
+2337999879817|C|32|T5_decision|resp_ms=0.289;D_ms=50;respectee
+2338049780836|C|33|T5_decision|resp_ms=0.190;D_ms=50;respectee
+2338101467245|C|34|T5_decision|resp_ms=1.878;D_ms=50;respectee
+2338152245313|C|35|T5_decision|resp_ms=2.654;D_ms=50;respectee
+2338201844245|C|36|T5_decision|resp_ms=2.253;D_ms=50;respectee
+2338249786474|C|37|T5_decision|resp_ms=0.196;D_ms=50;respectee
+2338299941342|C|38|T5_decision|resp_ms=0.345;D_ms=50;respectee
+2338351979765|C|39|T5_decision|resp_ms=2.385;D_ms=50;respectee
+2338400489870|C|40|T5_decision|resp_ms=0.898;D_ms=50;respectee
+2338449794950|C|41|T5_decision|resp_ms=0.204;D_ms=50;respectee
+2338499780028|C|42|T5_decision|resp_ms=0.189;D_ms=50;respectee
+2338551625377|C|43|T5_decision|resp_ms=2.035;D_ms=50;respectee
+2338602058118|C|44|T5_decision|resp_ms=2.468;D_ms=50;respectee
+2338649821745|C|45|T5_decision|resp_ms=0.230;D_ms=50;respectee
+2338699895573|C|46|T5_decision|resp_ms=0.304;D_ms=50;respectee
+2338750622934|C|47|T5_decision|resp_ms=1.032;D_ms=50;respectee
+2338802045253|C|48|T5_decision|resp_ms=2.455;D_ms=50;respectee
+2338849796452|C|49|T5_decision|resp_ms=0.206;D_ms=50;respectee
+2338900721567|C|50|T5_decision|resp_ms=1.131;D_ms=50;respectee
+2338950004643|C|51|T5_decision|resp_ms=0.414;D_ms=50;respectee
+2339002038743|C|52|T5_decision|resp_ms=2.448;D_ms=50;respectee
+2339049814791|C|53|T5_decision|resp_ms=0.222;D_ms=50;respectee
+2339102058500|C|54|T5_decision|resp_ms=2.468;D_ms=50;respectee
+2339149773235|C|55|T5_decision|resp_ms=0.183;D_ms=50;respectee
+2339201680983|C|56|T5_decision|resp_ms=2.082;D_ms=50;respectee
+2339251666051|C|57|T5_decision|resp_ms=2.069;D_ms=50;respectee
+2339275183680|INJ|339274959|inject|GATE_EVENT G12 down
+2339275404733|A|339274959|recv|GATE_EVENT G12 down
+2339299893638|C|58|T5_decision|resp_ms=0.302;D_ms=50;respectee
+2339349800861|C|59|T5_decision|resp_ms=0.209;D_ms=50;respectee
+2339372691991|C|339274959|ALERTE|resp_ms=0.135;D_ms=50;respectee
+2339372701209|A|339274959|predict_req|TU702 G15 dist=200
+2339382374752|A|339274959|predict_req|TU702 G18 dist=400
+2339387562021|A|0|T1_vols|resp_ms=16.167;D_ms=100;respectee
+2339388746295|A|339274959|predict_req|TU703 G15 dist=700
+2339394494248|A|339274959|predict_req|TU703 G18 dist=350
+2339399938502|C|60|T5_decision|resp_ms=0.346;D_ms=50;respectee
+2339404184479|A|339274959|predict_req|TU701 G15 dist=760
+2339412601779|A|339274959|predict_req|TU701 G18 dist=480
+2339418472661|A|339274959|decision_req|TU702 risk=0.003
+2339418624550|A|339274959|decision_req|TU703 risk=0.202
+2339418697926|A|339274959|decision_req|TU701 risk=0.229
+2339418813564|A|339274959|T3_appel_IA|resp_ms=46.305;D_ms=200;respectee
+2339471233097|C|61|T5_decision|resp_ms=21.644;D_ms=50;respectee
+2339488494043|A|1|T1_vols|resp_ms=17.097;D_ms=100;respectee
+2339501048764|C|62|T5_decision|resp_ms=1.462;D_ms=50;respectee
+2339511382422|C|339274959|decision|TU701 porte=G15 risque_porte=0.294 priorite=0.229 mode=ai reponse_ms=236.4
+2339511416646|C|339274959|T4_portes|resp_ms=40.228;D_ms=100;respectee
+2339571837841|C|63|T5_decision|resp_ms=22.245;D_ms=50;respectee
+2339590418127|A|2|T1_vols|resp_ms=19.020;D_ms=100;respectee
+2339601106159|C|64|T5_decision|resp_ms=1.512;D_ms=50;respectee
+2339611968545|C|339274959|decision|TU703 porte=G18 risque_porte=0.202 priorite=0.202 mode=ai reponse_ms=336.9
+2339612022540|C|339274959|T4_portes|resp_ms=40.234;D_ms=100;respectee
+2339672046684|C|65|T5_decision|resp_ms=22.454;D_ms=50;respectee
+2339690411889|A|3|T1_vols|resp_ms=19.013;D_ms=100;respectee
+2339701071348|C|66|T5_decision|resp_ms=1.484;D_ms=50;respectee
+2339712177887|C|339274959|decision|TU702 porte=bus risque_porte=0.000 priorite=0.003 mode=ai reponse_ms=437.2
+2339712233951|C|339274959|T4_portes|resp_ms=40.231;D_ms=100;respectee
+2339751028294|C|67|T5_decision|resp_ms=1.432;D_ms=50;respectee
+2339790814398|A|4|T1_vols|resp_ms=19.412;D_ms=100;respectee
+2339801038416|C|68|T5_decision|resp_ms=1.445;D_ms=50;respectee
+2339805942165|A|0|T2_files|resp_ms=34.645;D_ms=500;respectee
+2339851994331|C|69|T5_decision|resp_ms=2.401;D_ms=50;respectee
+2339890874840|A|5|T1_vols|resp_ms=19.473;D_ms=100;respectee
+2339901048991|C|70|T5_decision|resp_ms=1.448;D_ms=50;respectee
+2339952170241|C|71|T5_decision|resp_ms=2.570;D_ms=50;respectee
+2339987179275|A|6|T1_vols|resp_ms=15.776;D_ms=100;respectee
+2340000668958|C|72|T5_decision|resp_ms=1.079;D_ms=50;respectee
+2340051526096|C|73|T5_decision|resp_ms=1.929;D_ms=50;respectee
+2340089884020|A|7|T1_vols|resp_ms=18.419;D_ms=100;respectee
+2340100421913|C|74|T5_decision|resp_ms=0.831;D_ms=50;respectee
+2340152426001|C|75|T5_decision|resp_ms=2.829;D_ms=50;respectee
+2340190510704|A|8|T1_vols|resp_ms=19.109;D_ms=100;respectee
+2340200700461|C|76|T5_decision|resp_ms=1.110;D_ms=50;respectee
+2340250197653|C|77|T5_decision|resp_ms=0.604;D_ms=50;respectee
+2340287951265|A|9|T1_vols|resp_ms=16.550;D_ms=100;respectee
+2340300073134|C|78|T5_decision|resp_ms=0.412;D_ms=50;respectee
+2340302975815|A|1|T2_files|resp_ms=31.683;D_ms=500;respectee
+2340351998535|C|79|T5_decision|resp_ms=2.405;D_ms=50;respectee
+2340390583027|A|10|T1_vols|resp_ms=19.183;D_ms=100;respectee
+2340399798109|C|80|T5_decision|resp_ms=0.208;D_ms=50;respectee
+2340452598383|C|81|T5_decision|resp_ms=3.006;D_ms=50;respectee
+2340490263692|A|11|T1_vols|resp_ms=18.862;D_ms=100;respectee
+2340501941890|C|82|T5_decision|resp_ms=2.350;D_ms=50;respectee
+2340551976799|C|83|T5_decision|resp_ms=2.384;D_ms=50;respectee
+2340588380260|A|12|T1_vols|resp_ms=16.978;D_ms=100;respectee
+2340601898443|C|84|T5_decision|resp_ms=2.305;D_ms=50;respectee
+2340650718167|C|85|T5_decision|resp_ms=1.127;D_ms=50;respectee
+2340690288728|A|13|T1_vols|resp_ms=18.887;D_ms=100;respectee
+2340702076812|C|86|T5_decision|resp_ms=2.488;D_ms=50;respectee
+2340752296920|C|87|T5_decision|resp_ms=2.704;D_ms=50;respectee
+2340789678693|A|14|T1_vols|resp_ms=18.277;D_ms=100;respectee
+2340801705756|C|88|T5_decision|resp_ms=2.115;D_ms=50;respectee
+2340804666808|A|2|T2_files|resp_ms=33.372;D_ms=500;respectee
+2340851981829|C|89|T5_decision|resp_ms=2.388;D_ms=50;respectee
+2340890566363|A|15|T1_vols|resp_ms=19.163;D_ms=100;respectee
+2340901915098|C|90|T5_decision|resp_ms=2.324;D_ms=50;respectee
+2340951364856|C|91|T5_decision|resp_ms=1.773;D_ms=50;respectee
+2340989249384|A|16|T1_vols|resp_ms=17.851;D_ms=100;respectee
+2341002037970|C|92|T5_decision|resp_ms=2.449;D_ms=50;respectee
+2341051265240|C|93|T5_decision|resp_ms=1.667;D_ms=50;respectee
+2341088921052|A|17|T1_vols|resp_ms=17.521;D_ms=100;respectee
+2341100510326|C|94|T5_decision|resp_ms=0.918;D_ms=50;respectee
+2341151429768|C|95|T5_decision|resp_ms=1.832;D_ms=50;respectee
+2341189566334|A|18|T1_vols|resp_ms=18.165;D_ms=100;respectee
+2341202089425|C|96|T5_decision|resp_ms=2.499;D_ms=50;respectee
+2341250771841|C|97|T5_decision|resp_ms=1.180;D_ms=50;respectee
+2341288585661|A|19|T1_vols|resp_ms=17.185;D_ms=100;respectee
+2341301176330|C|98|T5_decision|resp_ms=1.587;D_ms=50;respectee
+2341305647042|A|3|T2_files|resp_ms=34.354;D_ms=500;respectee
+2341323716058|INJ|341323303|inject|DELAY_EVENT TU701 25
+2341324215395|A|341323303|recv|DELAY_EVENT TU701 25
+2341350746121|C|99|T5_decision|resp_ms=1.158;D_ms=50;respectee
+2341371822230|A|341323303|predict_req|TU701 G15 dist=760
+2341386749952|A|20|T1_vols|resp_ms=15.354;D_ms=100;respectee
+2341399897672|C|100|T5_decision|resp_ms=0.310;D_ms=50;respectee
+2341410318986|A|341323303|predict_req|TU701 G18 dist=480
+2341419386920|A|341323303|decision_req|TU701 risk=0.292
+2341419545228|A|341323303|T3_appel_IA|resp_ms=47.836;D_ms=200;respectee
+2341471583551|C|101|T5_decision|resp_ms=21.991;D_ms=50;respectee
+2341487445159|A|21|T1_vols|resp_ms=16.044;D_ms=100;respectee
+2341501082783|C|102|T5_decision|resp_ms=1.490;D_ms=50;respectee
+2341511719766|C|341323303|decision|TU701 porte=G15 risque_porte=0.358 priorite=0.292 mode=ai reponse_ms=188.4
+2341511754484|C|341323303|T4_portes|resp_ms=40.221;D_ms=100;respectee
+2341552091012|C|103|T5_decision|resp_ms=2.411;D_ms=50;respectee
+2341587873427|A|22|T1_vols|resp_ms=16.472;D_ms=100;respectee
+2341601894325|C|104|T5_decision|resp_ms=2.304;D_ms=50;respectee
+2341651023070|C|105|T5_decision|resp_ms=1.431;D_ms=50;respectee
+2341687547894|A|23|T1_vols|resp_ms=16.148;D_ms=100;respectee
+2341702077777|C|106|T5_decision|resp_ms=2.486;D_ms=50;respectee
+2341750378967|C|107|T5_decision|resp_ms=0.787;D_ms=50;respectee
+2341787463736|A|24|T1_vols|resp_ms=16.062;D_ms=100;respectee
+2341800490188|C|108|T5_decision|resp_ms=0.898;D_ms=50;respectee
+2341802426025|A|4|T2_files|resp_ms=31.130;D_ms=500;respectee
+2341851966307|C|109|T5_decision|resp_ms=2.373;D_ms=50;respectee
+2341887297698|A|25|T1_vols|resp_ms=15.899;D_ms=100;respectee
+2341901857279|C|110|T5_decision|resp_ms=2.269;D_ms=50;respectee
+2341952337829|C|111|T5_decision|resp_ms=2.740;D_ms=50;respectee
+2341987127711|A|26|T1_vols|resp_ms=15.725;D_ms=100;respectee
+2342001851650|C|112|T5_decision|resp_ms=2.260;D_ms=50;respectee
+2342050221772|C|113|T5_decision|resp_ms=0.628;D_ms=50;respectee
+2342086675179|A|27|T1_vols|resp_ms=15.275;D_ms=100;respectee
+2342101249435|C|114|T5_decision|resp_ms=1.660;D_ms=50;respectee
+2342151746656|C|115|T5_decision|resp_ms=2.156;D_ms=50;respectee
+2342186736188|A|28|T1_vols|resp_ms=15.335;D_ms=100;respectee
+2342201475343|C|116|T5_decision|resp_ms=1.886;D_ms=50;respectee
+2342252101653|C|117|T5_decision|resp_ms=2.505;D_ms=50;respectee
+2342286676532|A|29|T1_vols|resp_ms=15.277;D_ms=100;respectee
+2342299905422|C|118|T5_decision|resp_ms=0.315;D_ms=50;respectee
+2342305618363|A|5|T2_files|resp_ms=34.324;D_ms=500;respectee
+2342352149656|C|119|T5_decision|resp_ms=2.560;D_ms=50;respectee
+2342390434645|A|30|T1_vols|resp_ms=19.031;D_ms=100;respectee
+2342401029116|C|120|T5_decision|resp_ms=1.439;D_ms=50;respectee
+2342451936912|C|121|T5_decision|resp_ms=2.347;D_ms=50;respectee
+2342487128754|A|31|T1_vols|resp_ms=15.726;D_ms=100;respectee
+2342501872397|C|122|T5_decision|resp_ms=2.281;D_ms=50;respectee
+2342551949245|C|123|T5_decision|resp_ms=2.357;D_ms=50;respectee
+2342590540661|A|32|T1_vols|resp_ms=19.139;D_ms=100;respectee
+2342600659120|C|124|T5_decision|resp_ms=1.068;D_ms=50;respectee
+2342651941796|C|125|T5_decision|resp_ms=2.347;D_ms=50;respectee
+2342690507718|A|33|T1_vols|resp_ms=19.104;D_ms=100;respectee
+2342700889876|C|126|T5_decision|resp_ms=1.296;D_ms=50;respectee
+2342751995342|C|127|T5_decision|resp_ms=2.404;D_ms=50;respectee
+2342790199594|A|34|T1_vols|resp_ms=18.795;D_ms=100;respectee
+2342800253633|C|128|T5_decision|resp_ms=0.661;D_ms=50;respectee
+2342805630899|A|6|T2_files|resp_ms=34.331;D_ms=500;respectee
+2342850234348|C|129|T5_decision|resp_ms=0.635;D_ms=50;respectee
+2342890415413|A|35|T1_vols|resp_ms=19.015;D_ms=100;respectee
+2342900047485|C|130|T5_decision|resp_ms=0.456;D_ms=50;respectee
+2342951024812|C|131|T5_decision|resp_ms=1.430;D_ms=50;respectee
+2342989052157|A|36|T1_vols|resp_ms=17.649;D_ms=100;respectee
+2342999842314|C|132|T5_decision|resp_ms=0.248;D_ms=50;respectee
+2343052142393|C|133|T5_decision|resp_ms=2.551;D_ms=50;respectee
+2343088462965|A|37|T1_vols|resp_ms=17.062;D_ms=100;respectee
+2343101903823|C|134|T5_decision|resp_ms=2.313;D_ms=50;respectee
+2343149896256|C|135|T5_decision|resp_ms=0.303;D_ms=50;respectee
+2343190012569|A|38|T1_vols|resp_ms=18.606;D_ms=100;respectee
+2343202096511|C|136|T5_decision|resp_ms=2.502;D_ms=50;respectee
+2343252231184|C|137|T5_decision|resp_ms=2.638;D_ms=50;respectee
+2343290128626|A|39|T1_vols|resp_ms=18.728;D_ms=100;respectee
+2343301860186|C|138|T5_decision|resp_ms=2.267;D_ms=50;respectee
+2343305696818|A|7|T2_files|resp_ms=34.399;D_ms=500;respectee
+2343330067635|INJ|343329795|inject|QUEUE_EVENT 150
+2343330298846|A|343329795|recv|QUEUE_EVENT 150
+2343349785093|C|139|T5_decision|resp_ms=0.193;D_ms=50;respectee
+2343386694055|A|40|T1_vols|resp_ms=15.295;D_ms=100;respectee
+2343399942372|C|140|T5_decision|resp_ms=0.348;D_ms=50;respectee
+2343451572717|C|141|T5_decision|resp_ms=1.977;D_ms=50;respectee
+2343489989297|A|41|T1_vols|resp_ms=18.589;D_ms=100;respectee
+2343502029686|C|142|T5_decision|resp_ms=2.439;D_ms=50;respectee
+2343551330313|C|143|T5_decision|resp_ms=1.740;D_ms=50;respectee
+2343589136820|A|42|T1_vols|resp_ms=17.735;D_ms=100;respectee
+2343600949923|C|144|T5_decision|resp_ms=1.360;D_ms=50;respectee
+2343649765323|C|145|T5_decision|resp_ms=0.174;D_ms=50;respectee
+2343689028280|A|43|T1_vols|resp_ms=17.621;D_ms=100;respectee
+2343702312140|C|146|T5_decision|resp_ms=2.719;D_ms=50;respectee
+2343752118086|C|147|T5_decision|resp_ms=2.525;D_ms=50;respectee
+2343772104641|A|343329795|predict_req|TU702 G15 dist=200
+2343789061173|A|44|T1_vols|resp_ms=17.665;D_ms=100;respectee
+2343800856814|C|148|T5_decision|resp_ms=1.268;D_ms=50;respectee
+2343801869771|A|8|T2_files|resp_ms=30.577;D_ms=500;respectee
+2343806734506|A|343329795|predict_req|TU702 G18 dist=400
+2343825271421|A|343329795|predict_req|TU703 G15 dist=700
+2343834034303|A|343329795|predict_req|TU703 G18 dist=350
+2343850506623|C|149|T5_decision|resp_ms=0.914;D_ms=50;respectee
+2343862211311|A|343329795|predict_req|TU701 G15 dist=760
+2343887608430|A|45|T1_vols|resp_ms=16.207;D_ms=100;respectee
+2343900143348|C|150|T5_decision|resp_ms=0.548;D_ms=50;respectee
+2343908699441|A|343329795|predict_req|TU701 G18 dist=480
+2343925564664|A|343329795|decision_req|TU702 risk=0.004
+2343925763988|A|343329795|decision_req|TU703 risk=0.236
+2343925848419|A|343329795|decision_req|TU701 risk=0.327
+2343926012756|A|343329795|T3_appel_IA|resp_ms=154.203;D_ms=200;respectee
+2343972005600|C|151|T5_decision|resp_ms=22.411;D_ms=50;respectee
+2343986730549|A|46|T1_vols|resp_ms=15.330;D_ms=100;respectee
+2344000873989|C|152|T5_decision|resp_ms=1.283;D_ms=50;respectee
+2344012125430|C|343329795|decision|TU701 porte=G15 risque_porte=0.393 priorite=0.327 mode=ai reponse_ms=682.3
+2344012179883|C|343329795|T4_portes|resp_ms=40.228;D_ms=100;respectee
+2344072163596|C|153|T5_decision|resp_ms=22.572;D_ms=50;respectee
+2344090975347|A|47|T1_vols|resp_ms=19.579;D_ms=100;respectee
+2344100826886|C|154|T5_decision|resp_ms=1.241;D_ms=50;respectee
+2344112355640|C|343329795|decision|TU703 porte=G18 risque_porte=0.236 priorite=0.236 mode=ai reponse_ms=782.5
+2344112390448|C|343329795|T4_portes|resp_ms=40.281;D_ms=100;respectee
+2344172013924|C|155|T5_decision|resp_ms=22.417;D_ms=50;respectee
+2344186912805|A|48|T1_vols|resp_ms=15.513;D_ms=100;respectee
+2344201079373|C|156|T5_decision|resp_ms=1.491;D_ms=50;respectee
+2344212135642|C|343329795|decision|TU702 porte=bus risque_porte=0.000 priorite=0.004 mode=ai reponse_ms=882.3
+2344212219339|C|343329795|T4_portes|resp_ms=40.266;D_ms=100;respectee
+2344249972579|C|157|T5_decision|resp_ms=0.380;D_ms=50;respectee
+2344287800002|A|49|T1_vols|resp_ms=16.397;D_ms=100;respectee
+2344302018178|C|158|T5_decision|resp_ms=2.426;D_ms=50;respectee
+2344302776528|A|9|T2_files|resp_ms=31.481;D_ms=500;respectee
+2344351957779|C|159|T5_decision|resp_ms=2.365;D_ms=50;respectee
+2344390640558|A|50|T1_vols|resp_ms=19.239;D_ms=100;respectee
+2344401839104|C|160|T5_decision|resp_ms=2.248;D_ms=50;respectee
+2344451965257|C|161|T5_decision|resp_ms=2.374;D_ms=50;respectee
+2344487224861|A|51|T1_vols|resp_ms=15.824;D_ms=100;respectee
+2344501841322|C|162|T5_decision|resp_ms=2.253;D_ms=50;respectee
+2344551973751|C|163|T5_decision|resp_ms=2.382;D_ms=50;respectee
+2344587002118|A|52|T1_vols|resp_ms=15.599;D_ms=100;respectee
+2344601714366|C|164|T5_decision|resp_ms=2.123;D_ms=50;respectee
+2344652445118|C|165|T5_decision|resp_ms=2.848;D_ms=50;respectee
+2344687002260|A|53|T1_vols|resp_ms=15.602;D_ms=100;respectee
+2344700070966|C|166|T5_decision|resp_ms=0.479;D_ms=50;respectee
+2344750989304|C|167|T5_decision|resp_ms=1.393;D_ms=50;respectee
+2344789025354|A|54|T1_vols|resp_ms=17.619;D_ms=100;respectee
+2344801239089|C|168|T5_decision|resp_ms=1.649;D_ms=50;respectee
+2344801605559|A|10|T2_files|resp_ms=30.311;D_ms=500;respectee
+2344851958130|C|169|T5_decision|resp_ms=2.366;D_ms=50;respectee
+2344895239492|A|55|T1_vols|resp_ms=23.835;D_ms=100;respectee
+2344901090608|C|170|T5_decision|resp_ms=1.497;D_ms=50;respectee
+2344950241714|C|171|T5_decision|resp_ms=0.648;D_ms=50;respectee
+2344987750957|A|56|T1_vols|resp_ms=16.348;D_ms=100;respectee
+2345002026998|C|172|T5_decision|resp_ms=2.437;D_ms=50;respectee
+2345050985563|C|173|T5_decision|resp_ms=1.391;D_ms=50;respectee
+2345088975544|A|57|T1_vols|resp_ms=17.574;D_ms=100;respectee
+2345100917436|C|174|T5_decision|resp_ms=1.258;D_ms=50;respectee
+2345150359605|C|175|T5_decision|resp_ms=0.767;D_ms=50;respectee
+2345186643737|A|58|T1_vols|resp_ms=15.242;D_ms=100;respectee
+2345200545969|C|176|T5_decision|resp_ms=0.953;D_ms=50;respectee
+2345251926433|C|177|T5_decision|resp_ms=2.335;D_ms=50;respectee
+2345290764577|A|59|T1_vols|resp_ms=19.365;D_ms=100;respectee
+2345300243551|C|178|T5_decision|resp_ms=0.654;D_ms=50;respectee
+2345305684055|A|11|T2_files|resp_ms=34.389;D_ms=500;respectee
+2345352178920|C|179|T5_decision|resp_ms=2.583;D_ms=50;respectee
+2345390750538|A|60|T1_vols|resp_ms=19.349;D_ms=100;respectee
+2345401252586|C|180|T5_decision|resp_ms=1.663;D_ms=50;respectee
+2345452293523|C|181|T5_decision|resp_ms=2.701;D_ms=50;respectee
+2345488856271|A|61|T1_vols|resp_ms=17.451;D_ms=100;respectee
+2345499811531|C|182|T5_decision|resp_ms=0.221;D_ms=50;respectee
+2345552312419|C|183|T5_decision|resp_ms=2.713;D_ms=50;respectee
+2345590165789|A|62|T1_vols|resp_ms=18.766;D_ms=100;respectee
+2345601866688|C|184|T5_decision|resp_ms=2.276;D_ms=50;respectee
+2345651926032|C|185|T5_decision|resp_ms=2.336;D_ms=50;respectee
+2345690088966|A|63|T1_vols|resp_ms=18.691;D_ms=100;respectee
+2345700394682|C|186|T5_decision|resp_ms=0.807;D_ms=50;respectee
+2345750246376|C|187|T5_decision|resp_ms=0.651;D_ms=50;respectee
+2345789745944|A|64|T1_vols|resp_ms=18.343;D_ms=100;respectee
+2345802041830|C|188|T5_decision|resp_ms=2.451;D_ms=50;respectee
+2345802206090|A|12|T2_files|resp_ms=30.912;D_ms=500;respectee
+2345852307859|C|189|T5_decision|resp_ms=2.711;D_ms=50;respectee
+2345890518295|A|65|T1_vols|resp_ms=19.116;D_ms=100;respectee
+2345900839731|C|190|T5_decision|resp_ms=1.250;D_ms=50;respectee
+2345951580123|C|191|T5_decision|resp_ms=1.986;D_ms=50;respectee
+2345989349124|A|66|T1_vols|resp_ms=17.949;D_ms=100;respectee
+2346002055283|C|192|T5_decision|resp_ms=2.464;D_ms=50;respectee
+2346051456328|C|193|T5_decision|resp_ms=1.859;D_ms=50;respectee
+2346089583262|A|67|T1_vols|resp_ms=18.183;D_ms=100;respectee
+2346101863809|C|194|T5_decision|resp_ms=2.272;D_ms=50;respectee
+2346151133072|C|195|T5_decision|resp_ms=1.543;D_ms=50;respectee
+2346189266816|A|68|T1_vols|resp_ms=17.864;D_ms=100;respectee
+2346201434487|C|196|T5_decision|resp_ms=1.843;D_ms=50;respectee
+2346250792202|C|197|T5_decision|resp_ms=1.201;D_ms=50;respectee
+2346288794095|A|69|T1_vols|resp_ms=17.391;D_ms=100;respectee
+2346302087515|C|198|T5_decision|resp_ms=2.498;D_ms=50;respectee
+2346305616526|A|13|T2_files|resp_ms=34.322;D_ms=500;respectee
+2346349785037|C|199|T5_decision|resp_ms=0.195;D_ms=50;respectee

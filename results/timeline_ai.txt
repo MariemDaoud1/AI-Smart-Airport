@@ -1,0 +1,56 @@
+
+=== événement 302630362 : GATE_EVENT G12 down
+   t (ms)  nœud étape         détails
+      0.0  INJ  inject        GATE_EVENT G12 down
+      0.5  A    recv          GATE_EVENT G12 down
+     96.3  C    ALERTE        resp_ms=0.122;D_ms=50;respectee
+     96.4  A    predict_req   TU702 G15 dist=200
+    138.0  A    predict_req   TU702 G18 dist=400
+    150.3  A    predict_req   TU703 G15 dist=700
+    160.3  A    predict_req   TU703 G18 dist=350
+    169.9  A    predict_req   TU701 G15 dist=760
+    176.7  A    predict_req   TU701 G18 dist=480
+    182.9  A    decision_req  TU702 risk=0.003
+    183.1  A    decision_req  TU703 risk=0.202
+    183.2  A    decision_req  TU701 risk=0.229
+    183.2  A    T3_appel_IA   resp_ms=87.057;D_ms=200;respectee
+    295.7  C    decision      TU701 porte=G18 risque_porte=0.229 priorite=0.229 mode=ai reponse_ms=295.9
+    395.7  C    decision      TU703 porte=G15 risque_porte=0.278 priorite=0.202 mode=ai reponse_ms=395.8
+    495.8  C    decision      TU702 porte=bus risque_porte=0.000 priorite=0.003 mode=ai reponse_ms=496.0
+--> 3 décision(s), première à 295.7 ms, dernière à 495.8 ms après l'événement initial
+
+=== événement 304646920 : DELAY_EVENT TU701 25
+   t (ms)  nœud étape         détails
+      0.0  INJ  inject        DELAY_EVENT TU701 25
+      0.3  A    recv          DELAY_EVENT TU701 25
+     83.3  A    predict_req   TU701 G15 dist=760
+    103.6  A    predict_req   TU701 G18 dist=480
+    112.6  A    decision_req  TU701 risk=0.292
+    112.7  A    T3_appel_IA   resp_ms=29.605;D_ms=200;respectee
+    229.2  C    decision      TU701 porte=G18 risque_porte=0.292 priorite=0.292 mode=ai reponse_ms=229.5
+--> 1 décision(s), première à 229.2 ms, dernière à 229.2 ms après l'événement initial
+
+=== événement 306661243 : QUEUE_EVENT 150
+   t (ms)  nœud étape         détails
+      0.0  INJ  inject        QUEUE_EVENT 150
+      0.9  A    recv          QUEUE_EVENT 150
+    475.6  A    predict_req   TU702 G15 dist=200
+    514.0  A    predict_req   TU702 G18 dist=400
+    522.3  A    predict_req   TU703 G15 dist=700
+    531.1  A    predict_req   TU703 G18 dist=350
+    539.5  A    predict_req   TU701 G15 dist=760
+    548.0  A    predict_req   TU701 G18 dist=480
+    556.7  A    decision_req  TU702 risk=0.004
+    556.9  A    decision_req  TU703 risk=0.236
+    556.9  A    decision_req  TU701 risk=0.327
+    557.2  A    T3_appel_IA   resp_ms=81.892;D_ms=200;respectee
+    664.5  C    decision      TU701 porte=G18 risque_porte=0.327 priorite=0.327 mode=ai reponse_ms=664.8
+    765.7  C    decision      TU703 porte=G15 risque_porte=0.315 priorite=0.236 mode=ai reponse_ms=765.9
+    865.1  C    decision      TU702 porte=bus risque_porte=0.000 priorite=0.004 mode=ai reponse_ms=865.4
+--> 3 décision(s), première à 664.5 ms, dernière à 865.1 ms après l'événement initial
+
+=== Résumé (délai événement -> décision)
+       ev_id  événement                    décisions  1re (ms) dernière (ms)
+   302630362  GATE_EVENT G12 down                  3     295.7         495.8
+   304646920  DELAY_EVENT TU701 25                 1     229.2         229.2
+   306661243  QUEUE_EVENT 150                      3     664.5         865.1

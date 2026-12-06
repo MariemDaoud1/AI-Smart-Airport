@@ -1,0 +1,80 @@
+
+=== événement 565675961 : GATE_EVENT G12 down
+   t (ms)  nœud étape         détails
+      0.0  INJ  inject        GATE_EVENT G12 down
+      0.2  A    recv          GATE_EVENT G12 down
+     97.0  C    ALERTE        resp_ms=0.164;D_ms=50;respectee
+     97.1  A    predict_req   TU702 G15 dist=200
+    105.2  A    predict_req   TU702 G18 dist=400
+    111.4  A    predict_req   TU703 G15 dist=700
+    117.8  A    predict_req   TU703 G18 dist=350
+    123.9  A    predict_req   TU704 G15 dist=350
+    131.8  A    predict_req   TU704 G18 dist=550
+    140.0  A    predict_req   TU705 G15 dist=450
+    148.0  A    predict_req   TU705 G18 dist=600
+    154.5  A    predict_req   TU706 G15 dist=500
+    160.4  A    predict_req   TU706 G18 dist=300
+    166.0  A    predict_req   TU701 G15 dist=760
+    171.7  A    predict_req   TU701 G18 dist=480
+    177.5  A    decision_req  TU702 risk=0.003
+    177.6  A    decision_req  TU703 risk=0.202
+    177.7  A    decision_req  TU704 risk=0.058
+    177.8  A    decision_req  TU705 risk=0.347
+    178.0  A    decision_req  TU706 risk=0.012
+    178.2  A    decision_req  TU701 risk=0.229
+    178.2  A    T3_appel_IA   resp_ms=81.543;D_ms=200;respectee
+    268.7  C    decision      TU702 porte=G15 risque_porte=0.003 priorite=0.003 mode=fixed reponse_ms=269.0
+    370.0  C    decision      TU703 porte=G18 risque_porte=0.202 priorite=0.202 mode=fixed reponse_ms=370.2
+    469.6  C    decision      TU704 porte=bus risque_porte=0.000 priorite=0.058 mode=fixed reponse_ms=469.9
+    569.9  C    decision      TU705 porte=bus risque_porte=0.000 priorite=0.347 mode=fixed reponse_ms=570.2
+    669.9  C    decision      TU706 porte=bus risque_porte=0.000 priorite=0.012 mode=fixed reponse_ms=670.2
+    770.0  C    decision      TU701 porte=bus risque_porte=0.000 priorite=0.229 mode=fixed reponse_ms=770.3
+--> 6 décision(s), première à 268.7 ms, dernière à 770.0 ms après l'événement initial
+
+=== événement 567682202 : DELAY_EVENT TU701 25
+   t (ms)  nœud étape         détails
+      0.0  INJ  inject        DELAY_EVENT TU701 25
+      0.3  A    recv          DELAY_EVENT TU701 25
+     94.3  A    predict_req   TU701 G15 dist=760
+    117.1  A    predict_req   TU701 G18 dist=480
+    143.7  A    decision_req  TU701 risk=0.292
+    143.9  A    T3_appel_IA   resp_ms=49.788;D_ms=200;respectee
+    263.5  C    decision      TU701 porte=bus risque_porte=0.000 priorite=0.292 mode=fixed reponse_ms=263.8
+--> 1 décision(s), première à 263.5 ms, dernière à 263.5 ms après l'événement initial
+
+=== événement 569690445 : QUEUE_EVENT 150
+   t (ms)  nœud étape         détails
+      0.0  INJ  inject        QUEUE_EVENT 150
+      2.5  A    recv          QUEUE_EVENT 150
+      3.6  A    predict_req   TU702 G15 dist=200
+     44.2  A    predict_req   TU702 G18 dist=400
+     53.2  A    predict_req   TU703 G15 dist=700
+     62.4  A    predict_req   TU703 G18 dist=350
+     71.2  A    predict_req   TU704 G15 dist=350
+     79.9  A    predict_req   TU704 G18 dist=550
+     99.6  A    predict_req   TU705 G15 dist=450
+    109.9  A    predict_req   TU705 G18 dist=600
+    118.8  A    predict_req   TU706 G15 dist=500
+    129.2  A    predict_req   TU706 G18 dist=300
+    137.5  A    predict_req   TU701 G15 dist=760
+    143.7  A    predict_req   TU701 G18 dist=480
+    149.4  A    decision_req  TU702 risk=0.004
+    149.6  A    decision_req  TU703 risk=0.236
+    149.6  A    decision_req  TU704 risk=0.075
+    149.8  A    decision_req  TU705 risk=0.386
+    149.9  A    decision_req  TU706 risk=0.014
+    150.0  A    decision_req  TU701 risk=0.327
+    150.1  A    T3_appel_IA   resp_ms=146.605;D_ms=200;respectee
+    255.4  C    decision      TU702 porte=G15 risque_porte=0.004 priorite=0.004 mode=fixed reponse_ms=255.8
+    355.4  C    decision      TU703 porte=G18 risque_porte=0.236 priorite=0.236 mode=fixed reponse_ms=355.8
+    455.6  C    decision      TU704 porte=bus risque_porte=0.000 priorite=0.075 mode=fixed reponse_ms=455.9
+    555.4  C    decision      TU705 porte=bus risque_porte=0.000 priorite=0.386 mode=fixed reponse_ms=555.7
+    655.5  C    decision      TU706 porte=bus risque_porte=0.000 priorite=0.014 mode=fixed reponse_ms=655.8
+    755.5  C    decision      TU701 porte=bus risque_porte=0.000 priorite=0.327 mode=fixed reponse_ms=755.8
+--> 6 décision(s), première à 255.4 ms, dernière à 755.5 ms après l'événement initial
+
+=== Résumé (délai événement -> décision)
+       ev_id  événement                    décisions  1re (ms) dernière (ms)
+   565675961  GATE_EVENT G12 down                  6     268.7         770.0
+   567682202  DELAY_EVENT TU701 25                 1     263.5         263.5
+   569690445  QUEUE_EVENT 150                      6     255.4         755.5
