@@ -1,0 +1,35 @@
+Nœud A (vols) sur :5001, 3 vols, IA nœud B, file 135 personnes = 20.0 min, ordonnanceur normal
+En attente d'événements : ./bin/inject delay TU701 25 | gate G12 down | queue 150
+A: événement reçu : GATE_EVENT G12 1
+A: T1 : porte G12 hors service -> réévaluation de tous les vols
+A: TU702 via G15 (200 m) risque=0.003 (inférence 9.17 ms)
+A: TU702 via G18 (400 m) risque=0.004 (inférence 8.22 ms)
+A: TU703 via G15 (700 m) risque=0.278 (inférence 7.57 ms)
+A: TU703 via G18 (350 m) risque=0.202 (inférence 5.64 ms)
+A: TU701 via G15 (760 m) risque=0.294 (inférence 5.40 ms)
+A: TU701 via G18 (480 m) risque=0.229 (inférence 5.73 ms)
+A: ev 265739924 : 6 inférence(s) en 44.7 ms, attente sécurité 20.0 min
+[T3_appel_IA] job 1 : réponse 45.15 ms / deadline 200 ms : respectée
+A: événement reçu : DELAY_EVENT TU701 25
+A: T1 : TU701 retardé de 25 min -> réévaluation de ce vol
+A: TU701 via G15 (760 m) risque=0.358 (inférence 66.63 ms)
+A: TU701 via G18 (480 m) risque=0.292 (inférence 8.44 ms)
+A: ev 267747652 : 2 inférence(s) en 76.4 ms, attente sécurité 20.0 min
+[T3_appel_IA] job 2 : réponse 76.67 ms / deadline 200 ms : respectée
+A: événement reçu : file de sécurité = 150 personnes
+A: T2 : file de 150 personnes -> attente 22.2 min (avant 20.0 min) -> réévaluation de tous les vols
+A: TU702 via G15 (200 m) risque=0.004 (inférence 70.55 ms)
+A: TU702 via G18 (400 m) risque=0.004 (inférence 8.88 ms)
+A: TU703 via G15 (700 m) risque=0.315 (inférence 22.41 ms)
+A: TU703 via G18 (350 m) risque=0.236 (inférence 8.61 ms)
+A: TU701 via G15 (760 m) risque=0.393 (inférence 8.33 ms)
+A: TU701 via G18 (480 m) risque=0.327 (inférence 8.76 ms)
+A: ev 269757637 : 6 inférence(s) en 131.4 ms, attente sécurité 22.2 min
+[T3_appel_IA] job 3 : réponse 142.75 ms / deadline 200 ms : respectée
+
+tâche         type     P      C     D   jobs   rép.moy   rép.max dépas.
+T1_vols        per    100   15.0   100     70   17.90 ms   23.65 ms      0
+T2_files       per    500   30.0   500     14   34.74 ms   46.89 ms      0
+T3_appel_IA    spo    200   80.0   200      3   88.19 ms  142.75 ms      0
+ALERTE         spo      0    1.0    50      0    0.00 ms    0.00 ms      0
+U (C/P, hors apériodique) = 0.610

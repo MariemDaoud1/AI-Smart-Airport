@@ -1,0 +1,14 @@
+===== 6 VOLS SANS IA =====
+DECISION TU702 priorité=0.003 porte=G15 risque_porte=0.003 réponse=269.0 ms depuis l'événement [FIXE, porte : risque min]
+DECISION TU703 priorité=0.202 porte=G18 risque_porte=0.202 réponse=370.2 ms depuis l'événement [FIXE, porte : risque min]
+DECISION TU704 priorité=0.058 porte=AUCUNE->bus risque_porte=0.000 réponse=469.9 ms depuis l'événement [FIXE, porte : risque min]
+DECISION TU705 priorité=0.347 porte=AUCUNE->bus risque_porte=0.000 réponse=570.2 ms depuis l'événement [FIXE, porte : risque min]
+DECISION TU706 priorité=0.012 porte=AUCUNE->bus risque_porte=0.000 réponse=670.2 ms depuis l'événement [FIXE, porte : risque min]
+DECISION TU701 priorité=0.229 porte=AUCUNE->bus risque_porte=0.000 réponse=770.3 ms depuis l'événement [FIXE, porte : risque min]
+===== 6 VOLS AVEC IA =====
+DECISION TU705 priorité=0.347 porte=G15 risque_porte=0.347 réponse=267.5 ms depuis l'événement [IA, porte : risque min]
+DECISION TU701 priorité=0.229 porte=G18 risque_porte=0.229 réponse=365.6 ms depuis l'événement [IA, porte : risque min]
+DECISION TU703 priorité=0.202 porte=AUCUNE->bus risque_porte=0.000 réponse=465.9 ms depuis l'événement [IA, porte : risque min]
+DECISION TU704 priorité=0.058 porte=AUCUNE->bus risque_porte=0.000 réponse=565.2 ms depuis l'événement [IA, porte : risque min]
+DECISION TU706 priorité=0.012 porte=AUCUNE->bus risque_porte=0.000 réponse=665.3 ms depuis l'événement [IA, porte : risque min]
+DECISION TU702 priorité=0.003 porte=AUCUNE->bus risque_porte=0.000 réponse=767.5 ms depuis l'événement [IA, porte : risque min]

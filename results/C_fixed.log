@@ -1,0 +1,39 @@
+Nœud C (décision) sur :5003, ordre FIXE (ordre d'arrivée), porte au risque minimal, ordonnanceur normal
+GATE_DOWN G12 (ev 265739924)
+   portes : G12=hors-service G15=libre G18=libre
+!!! ALERTE CRITIQUE (ev 265739924) : porte G12 hors service
+[ALERTE] job 1 : réponse 0.16 ms / deadline 50 ms : respectée
+DECISION_REQ TU702 risque=0.003 (G12 9.000, G15 0.003, G18 0.004) ev 265739924
+DECISION_REQ TU703 risque=0.202 (G12 9.000, G15 0.278, G18 0.202) ev 265739924
+DECISION_REQ TU701 risque=0.229 (G12 9.000, G15 0.294, G18 0.229) ev 265739924
+   portes : G12=hors-service G15=TU702 G18=libre
+DECISION TU702 priorité=0.003 porte=G15 risque_porte=0.003 réponse=231.5 ms depuis l'événement [FIXE, porte : risque min]
+[T4_portes] job 1 : réponse 40.22 ms / deadline 100 ms : respectée
+   portes : G12=hors-service G15=TU702 G18=TU703
+DECISION TU703 priorité=0.202 porte=G18 risque_porte=0.202 réponse=331.7 ms depuis l'événement [FIXE, porte : risque min]
+[T4_portes] job 2 : réponse 40.27 ms / deadline 100 ms : respectée
+   portes : G12=hors-service G15=TU702 G18=TU703
+DECISION TU701 priorité=0.229 porte=AUCUNE->bus risque_porte=0.000 réponse=431.5 ms depuis l'événement [FIXE, porte : risque min]
+[T4_portes] job 3 : réponse 40.23 ms / deadline 100 ms : respectée
+DECISION_REQ TU701 risque=0.292 (G12 9.000, G15 0.358, G18 0.292) ev 267747652
+   portes : G12=hors-service G15=TU702 G18=TU703
+DECISION TU701 priorité=0.292 porte=AUCUNE->bus risque_porte=0.000 réponse=273.6 ms depuis l'événement [FIXE, porte : risque min]
+[T4_portes] job 4 : réponse 40.22 ms / deadline 100 ms : respectée
+DECISION_REQ TU702 risque=0.004 (G12 9.000, G15 0.004, G18 0.004) ev 269757637
+DECISION_REQ TU703 risque=0.236 (G12 9.000, G15 0.315, G18 0.236) ev 269757637
+DECISION_REQ TU701 risque=0.327 (G12 9.000, G15 0.393, G18 0.327) ev 269757637
+   portes : G12=hors-service G15=TU702 G18=libre
+DECISION TU702 priorité=0.004 porte=G15 risque_porte=0.004 réponse=712.0 ms depuis l'événement [FIXE, porte : risque min]
+[T4_portes] job 5 : réponse 40.21 ms / deadline 100 ms : respectée
+   portes : G12=hors-service G15=TU702 G18=TU703
+DECISION TU703 priorité=0.236 porte=G18 risque_porte=0.236 réponse=811.7 ms depuis l'événement [FIXE, porte : risque min]
+[T4_portes] job 6 : réponse 40.18 ms / deadline 100 ms : respectée
+   portes : G12=hors-service G15=TU702 G18=TU703
+DECISION TU701 priorité=0.327 porte=AUCUNE->bus risque_porte=0.000 réponse=911.6 ms depuis l'événement [FIXE, porte : risque min]
+[T4_portes] job 7 : réponse 40.34 ms / deadline 100 ms : respectée
+
+tâche         type     P      C     D   jobs   rép.moy   rép.max dépas.
+T5_decision    per     50   20.0    50    199    2.51 ms   22.73 ms      0
+T4_portes      spo    100   40.0   100      7   40.24 ms   40.34 ms      0
+ALERTE         spo      0    1.0    50      1    0.16 ms    0.16 ms      0
+U (C/P, hors apériodique) = 0.800

@@ -1,0 +1,4 @@
+clients   req   RTT moy   RTT p99  inférence  réseau+file    débit
+      1  1000    8.45ms   20.39ms     7.91ms       0.54ms    118/s
+     10  1000  485.70ms  574.12ms   483.27ms       2.43ms     21/s
+     50  1000 2358.73ms 3216.65ms  2341.21ms      17.52ms     20/s
