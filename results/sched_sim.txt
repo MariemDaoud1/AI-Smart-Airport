@@ -1,0 +1,58 @@
+### Jeux du guide (9 Gantt)
+== base  U=0.65
+  RM     dépassements:   0  
+  DM     dépassements:   0  
+  EDF    dépassements:   0  
+== rm_vs_edf  U=0.97
+  RM     dépassements:   1  {'T2': 1}
+  DM     dépassements:   1  {'T2': 1}
+  EDF    dépassements:   0  
+== rm_vs_dm  U=0.40
+  RM     dépassements:   1  {'T2': 1}
+  DM     dépassements:   0  
+  EDF    dépassements:   0  
+
+### Nos tâches T1 à T5
+== noeud_A  U=0.21
+  RM     dépassements:   0  
+  DM     dépassements:   0  
+  EDF    dépassements:   0  
+== noeud_C  U=0.80
+  RM     dépassements:   0  
+  DM     dépassements:   0  
+  EDF    dépassements:   0  
+== un_seul_cpu  U=1.41
+  RM     dépassements:   7  {'T2_files': 2, 'T3_ia': 5}
+  DM     dépassements:   7  {'T2_files': 2, 'T3_ia': 5}
+  EDF    dépassements:  41  {'T1_vols': 9, 'T2_files': 2, 'T3_ia': 4, 'T4_portes': 9, 'T5_decision': 17}
+
+### Étude de charge sur base (nombre de dépassements)
+  C x1.0 -> {'RM': 0, 'DM': 0, 'EDF': 0}
+  C x1.5 -> {'RM': 0, 'DM': 0, 'EDF': 0}
+  C x2.0 -> {'RM': 1, 'DM': 1, 'EDF': 2}
+  C x2.5 -> {'RM': 3, 'DM': 3, 'EDF': 4}
+  C x3.0 -> {'RM': 3, 'DM': 3, 'EDF': 6}
+
+### EDF classique contre EDF guidée par l'IA (mêmes tâches)
+  source du risque : noeud B (port 5002), 200 requêtes
+  aller-retour A->B->A : moyenne 3.62 ms, p99 7.89 ms
+  dont communication (aller-retour - inférence) : moyenne 0.30 ms, p99 4.63 ms
+  TU701 retard  22 min, correspondance  55 min, porte 480 m -> risque 0.229
+  TU710 retard  89 min, correspondance 100 min, porte 300 m -> risque 0.501
+  TU711 retard  63 min, correspondance  60 min, porte 480 m -> risque 0.569
+  TU712 retard  21 min, correspondance  80 min, porte 300 m -> risque 0.016
+  TU713 retard  70 min, correspondance 115 min, porte 480 m -> risque 0.090
+  TU714 retard  29 min, correspondance 120 min, porte 300 m -> risque 0.011
+  TU715 retard  93 min, correspondance  55 min, porte 750 m -> risque 0.919
+  TU716 retard 118 min, correspondance  89 min, porte 300 m -> risque 0.619
+  TU717 retard  15 min, correspondance  64 min, porte 750 m -> risque 0.039
+  TU718 retard 134 min, correspondance  61 min, porte 480 m -> risque 0.789
+  BETA=50 ms ; pondéré = somme des risques des jobs ratés ; haut risque = vols à risque >= 0,3
+  noeud_C      C x1.0  EDF:  0 dép., pondéré  0.00, haut risque  0 | EDF_IA:  0 dép., pondéré  0.00, haut risque  0
+  noeud_C      C x1.1  EDF:  0 dép., pondéré  0.00, haut risque  0 | EDF_IA:  0 dép., pondéré  0.00, haut risque  0
+  noeud_C      C x1.2  EDF:  0 dép., pondéré  0.00, haut risque  0 | EDF_IA:  0 dép., pondéré  0.00, haut risque  0
+  noeud_C      C x1.3  EDF: 47 dép., pondéré 18.63, haut risque 25 | EDF_IA: 45 dép., pondéré 15.45, haut risque 19
+  un_seul_cpu  C x1.0  EDF: 88 dép., pondéré 35.02, haut risque 33 | EDF_IA: 87 dép., pondéré 34.24, haut risque 32
+  un_seul_cpu  C x1.1  EDF: 90 dép., pondéré 35.75, haut risque 34 | EDF_IA: 88 dép., pondéré 34.47, haut risque 32
+  un_seul_cpu  C x1.2  EDF: 90 dép., pondéré 35.75, haut risque 34 | EDF_IA: 89 dép., pondéré 34.97, haut risque 32
+  un_seul_cpu  C x1.3  EDF: 90 dép., pondéré 35.75, haut risque 34 | EDF_IA: 90 dép., pondéré 35.48, haut risque 33

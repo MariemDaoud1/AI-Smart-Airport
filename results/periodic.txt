@@ -1,0 +1,28 @@
+### ./bin/periodic
+== periodic : ordonnanceur normal, 5 s
+tâche         type     P      C     D   jobs   rép.moy   rép.max dépas.
+T5_decision    per     50   20.0    50    100   20.25 ms   20.61 ms      0
+T1_vols        per    100   15.0   100     50   15.38 ms   15.94 ms      0
+T2_files       per    500   30.0   500     10   30.40 ms   30.61 ms      0
+U (C/P, hors apériodique) = 0.610
+### taskset -c 0 ./bin/periodic
+== periodic : ordonnanceur normal, 5 s
+tâche         type     P      C     D   jobs   rép.moy   rép.max dépas.
+T5_decision    per     50   20.0    50    100   21.41 ms   32.48 ms      0
+T1_vols        per    100   15.0   100     50   18.20 ms   24.40 ms      0
+T2_files       per    500   30.0   500     10   36.43 ms   38.92 ms      0
+U (C/P, hors apériodique) = 0.610
+### taskset -c 0 ./bin/periodic rt
+== periodic : SCHED_FIFO, 5 s
+tâche         type     P      C     D   jobs   rép.moy   rép.max dépas.
+T5_decision    per     50   20.0    50    100   20.19 ms   20.42 ms      0
+T1_vols        per    100   15.0   100     50   35.33 ms   35.78 ms      0
+T2_files       per    500   30.0   500     10   69.68 ms   70.44 ms      0
+U (C/P, hors apériodique) = 0.610
+### taskset -c 0 ./bin/periodic rt overload
+== periodic : SCHED_FIFO, surcharge, 5 s
+tâche         type     P      C     D   jobs   rép.moy   rép.max dépas.
+T5_decision    per     50   45.0    50    100   45.04 ms   45.24 ms      0
+T1_vols        per    100   15.0   100     50   94.35 ms   95.31 ms      0
+T2_files       per    500   30.0   500     10  184.51 ms  195.07 ms      0
+U (C/P, hors apériodique) = 1.110
